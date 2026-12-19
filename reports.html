@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Masareefi | Reports</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Masareefi</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Dashboard</a><a href="add.html">Add Expense</a
+        ><a href="transactions.html">Transactions</a
+        ><a href="budget.html">Budget</a><a href="reports.html">Reports</a
+        ><a href="about.html">About</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Expense Reports</h1>
+      <section class="panel">
+        <label class="filter-label">Choose a month<input id="report-month" type="month"
+        /></label>
+        <p id="report-total" class="metric">EGP 0.00</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Total</th>
+                <th>Share of monthly spending</th>
+              </tr>
+            </thead>
+            <tbody id="report-body"></tbody>
+          </table>
+        </div>
+        <p id="report-empty" class="empty" hidden>
+          No expenses recorded for this month.
+        </p>
+      </section>
+    </main>
+    <footer>Masareefi</footer>
+  </body>
+</html>

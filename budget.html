@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Masareefi | Budget</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Masareefi</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Dashboard</a><a href="add.html">Add Expense</a
+        ><a href="transactions.html">Transactions</a
+        ><a href="budget.html">Budget</a><a href="reports.html">Reports</a
+        ><a href="about.html">About</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Monthly Budget</h1>
+      <p class="muted">Set one amount to track your spending this month.</p>
+      <form id="budget-form" class="panel form-grid">
+        <label>Budget in Egyptian pounds<input
+            id="budget-amount"
+            type="number"
+            min="1"
+            step="1"
+            inputmode="decimal"
+            required /></label
+        ><button type="submit">Save Budget</button>
+        <p
+          id="budget-feedback"
+          class="feedback"
+          role="status"
+          aria-live="polite"
+        ></p>
+      </form>
+      <section class="panel">
+        <h2>Current Month Summary</h2>
+        <p>Total expenses: <strong id="budget-spending">EGP 0.00</strong></p>
+        <p>Remaining: <strong id="budget-left">No budget set yet</strong></p>
+        <progress
+          id="budget-progress"
+          value="0"
+          max="100"
+          aria-label="Share of budget spent">
+          0%
+        </progress>
+        <p id="budget-progress-label" class="muted"></p>
+      </section>
+    </main>
+    <footer>Masareefi/footer>
+  </body>
+</html>

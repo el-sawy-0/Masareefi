@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Masareefi | Add Expense</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Masareefi</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Dashboard</a><a href="add.html">Add Expense</a
+        ><a href="transactions.html">Transactions</a
+        ><a href="budget.html">Budget</a><a href="reports.html">Reports</a
+        ><a href="about.html">About</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Add Expense</h1>
+      <p class="muted">
+        Enter the expense details and save them.
+      </p>
+      <form id="expense-form" class="panel form-grid" novalidate>
+        <label>Amount in Egyptian pounds<input id="amount" name="amount" type="number" min="1" step="1" inputmode="decimal" required/></label>
+        <label>Category<select id="category" name="category" required>
+            <option value="">Choose a category</option>
+            <option>Food & Drinks</option>
+            <option>Transportation</option>
+            <option>Education</option>
+            <option>Housing & Bills</option>
+            <option>Entertainment</option>
+            <option>Health</option>
+            <option>Other</option>
+          </select></label>
+          <label>Date<input id="date" name="date" type="date" required /></label>
+          <label>Note (optional)<input
+            id="note"
+            name="note"
+            type="text"
+            maxlength="120"
+            placeholder="Example: Campus lunch" /></label>
+            <button type="submit">Save Expense</button>
+        <p id="form-feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+    <footer>Masareefi</footer>
+  </body>
+</html>

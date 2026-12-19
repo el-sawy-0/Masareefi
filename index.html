@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Masareefi | Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Masareefi</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Dashboard</a><a href="add.html">Add Expense</a
+        ><a href="transactions.html">Transactions</a
+        ><a href="budget.html">Budget</a><a href="reports.html">Reports</a
+        ><a href="about.html">About</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Expense Dashboard</h1>
+      <p class="muted">A summary of your expenses for the current month.</p>
+      <section class="cards">
+        <article class="card">
+          <h2>This Month’s Expenses</h2>
+          <p class="metric" id="month-total">EGP 0.00</p>
+        </article>
+        <article class="card">
+          <h2>Remaining Budget</h2>
+          <p class="metric" id="remaining-budget">No budget set yet</p>
+        </article>
+      </section>
+      <section class="panel">
+        <div class="section-heading">
+          <h2>Last Five Expenses</h2>
+          <a href="transactions.html">View All</a>
+        </div>
+        <div id="recent-list" class="expense-list"></div>
+        <p id="dashboard-empty" class="empty" hidden>
+          No expenses yet. <a href="add.html">Add your first expense</a>.
+        </p>
+      </section>
+    </main>
+    <footer>Masareefi</footer>
+  </body>
+</html>
